@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T19:50:15.275Z",
+  "lastUpdated": "2026-11-30T05:46:01.475Z",
   "store": "Kvore",
   "domain": "kvore.com.au",
   "currency": "AUD",
@@ -7,9 +7,9 @@
     "totalRevenue": 0,
     "totalOrders": 0,
     "aov": 0,
-    "totalCustomers": 11,
+    "totalCustomers": 12,
     "activeSubscribers": 5,
-    "notSubscribed": 2,
+    "notSubscribed": 1,
     "unsubscribed": 0,
     "totalProducts": 7,
     "totalInventory": 305
@@ -41,10 +41,6 @@
     }
   },
   "dailyRevenue": [
-    {
-      "date": "2026-10-31",
-      "revenue": 0
-    },
     {
       "date": "2026-11-01",
       "revenue": 0
@@ -159,6 +155,10 @@
     },
     {
       "date": "2026-11-29",
+      "revenue": 0
+    },
+    {
+      "date": "2026-11-30",
       "revenue": 0
     }
   ],
