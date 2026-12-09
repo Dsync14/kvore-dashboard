@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T22:57:07.873Z",
+  "lastUpdated": "2026-12-09T09:07:38.202Z",
   "store": "Kvore",
   "domain": "kvore.com.au",
   "currency": "AUD",
@@ -12,7 +12,7 @@
     "notSubscribed": 1,
     "unsubscribed": 0,
     "totalProducts": 7,
-    "totalInventory": 305
+    "totalInventory": 300
   },
   "salesTrend": {
     "today": {
@@ -41,10 +41,6 @@
     }
   },
   "dailyRevenue": [
-    {
-      "date": "2026-11-09",
-      "revenue": 0
-    },
     {
       "date": "2026-11-10",
       "revenue": 0
@@ -160,6 +156,10 @@
     {
       "date": "2026-12-08",
       "revenue": 0
+    },
+    {
+      "date": "2026-12-09",
+      "revenue": 0
     }
   ],
   "products": [
@@ -186,7 +186,7 @@
       "type": "T Shirt",
       "sku": "KV-TS-ORW-S",
       "price": 60,
-      "inventory": 52,
+      "inventory": 50,
       "unitsSold": 0,
       "revenue": 0
     },
@@ -204,7 +204,7 @@
       "type": "T Shirt",
       "sku": "KV-TS-ORB-S",
       "price": 60,
-      "inventory": 55,
+      "inventory": 54,
       "unitsSold": 0,
       "revenue": 0
     },
@@ -213,7 +213,7 @@
       "type": "T Shirt",
       "sku": "KV-TS-MU-S",
       "price": 60,
-      "inventory": 54,
+      "inventory": 52,
       "unitsSold": 0,
       "revenue": 0
     },
@@ -233,7 +233,7 @@
       "revenue": 0
     },
     "T Shirt": {
-      "units": 213,
+      "units": 208,
       "revenue": 0
     },
     "Other": {
