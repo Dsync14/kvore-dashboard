@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-10T02:10:51.399Z",
+  "lastUpdated": "2026-12-11T05:08:17.279Z",
   "store": "Kvore",
   "domain": "kvore.com.au",
   "currency": "AUD",
   "metrics": {
-    "totalRevenue": 0,
-    "totalOrders": 0,
-    "aov": 0,
-    "totalCustomers": 16,
-    "activeSubscribers": 12,
+    "totalRevenue": 149.5,
+    "totalOrders": 2,
+    "aov": 74.75,
+    "totalCustomers": 17,
+    "activeSubscribers": 13,
     "notSubscribed": 2,
     "unsubscribed": 0,
     "totalProducts": 7,
-    "totalInventory": 300
+    "totalInventory": 296
   },
   "salesTrend": {
     "today": {
@@ -21,19 +21,19 @@
       "trend": "flat"
     },
     "thisWeek": {
-      "revenue": 0,
-      "orders": 0,
-      "trend": "flat"
+      "revenue": 149.5,
+      "orders": 2,
+      "trend": "up"
     },
     "thisMonth": {
-      "revenue": 0,
-      "orders": 0,
-      "trend": "flat"
+      "revenue": 149.5,
+      "orders": 2,
+      "trend": "up"
     },
     "last30Days": {
-      "revenue": 0,
-      "orders": 0,
-      "trend": "flat"
+      "revenue": 149.5,
+      "orders": 2,
+      "trend": "up"
     },
     "prevMonth": {
       "revenue": 0,
@@ -41,10 +41,6 @@
     }
   },
   "dailyRevenue": [
-    {
-      "date": "2026-11-11",
-      "revenue": 0
-    },
     {
       "date": "2026-11-12",
       "revenue": 0
@@ -159,36 +155,49 @@
     },
     {
       "date": "2026-12-10",
+      "revenue": 149.5
+    },
+    {
+      "date": "2026-12-11",
       "revenue": 0
     }
   ],
   "products": [
     {
-      "name": "Black Essential Socks",
-      "type": "Socks",
-      "sku": "KV-SK-BLK",
-      "price": 15,
-      "inventory": 46,
-      "unitsSold": 0,
-      "revenue": 0
-    },
-    {
       "name": "Blue Label Fragment Tee",
       "type": "T Shirt",
       "sku": "KV-TS-BLF-S",
       "price": 65,
-      "inventory": 52,
-      "unitsSold": 0,
-      "revenue": 0
+      "inventory": 51,
+      "unitsSold": 1,
+      "revenue": 65
     },
     {
       "name": "Off Radar Moto Tee",
       "type": "T Shirt",
       "sku": "KV-TS-ORW-S",
       "price": 60,
-      "inventory": 50,
-      "unitsSold": 0,
-      "revenue": 0
+      "inventory": 49,
+      "unitsSold": 1,
+      "revenue": 60
+    },
+    {
+      "name": "Black Essential Socks",
+      "type": "Socks",
+      "sku": "KV-SK-BLK",
+      "price": 15,
+      "inventory": 45,
+      "unitsSold": 1,
+      "revenue": 15
+    },
+    {
+      "name": "White Essential Socks",
+      "type": "Socks",
+      "sku": "KV-SK-WHT",
+      "price": 15,
+      "inventory": 45,
+      "unitsSold": 1,
+      "revenue": 15
     },
     {
       "name": "Signature Gift card",
@@ -216,30 +225,36 @@
       "inventory": 52,
       "unitsSold": 0,
       "revenue": 0
-    },
-    {
-      "name": "White Essential Socks",
-      "type": "Socks",
-      "sku": "KV-SK-WHT",
-      "price": 15,
-      "inventory": 46,
-      "unitsSold": 0,
-      "revenue": 0
     }
   ],
   "categoryDistribution": {
-    "Socks": {
-      "units": 92,
-      "revenue": 0
-    },
     "T Shirt": {
-      "units": 208,
-      "revenue": 0
+      "units": 206,
+      "revenue": 125
+    },
+    "Socks": {
+      "units": 90,
+      "revenue": 30
     },
     "Other": {
       "units": 0,
       "revenue": 0
     }
   },
-  "recentOrders": []
+  "recentOrders": [
+    {
+      "id": 1005,
+      "date": "2026-12-10T21:29:58+11:00",
+      "customer": "Manish",
+      "total": 85.5,
+      "status": "paid"
+    },
+    {
+      "id": 1004,
+      "date": "2026-12-10T18:29:09+11:00",
+      "customer": "Shikha",
+      "total": 64,
+      "status": "paid"
+    }
+  ]
 }
