@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T05:08:17.279Z",
+  "lastUpdated": "2026-12-12T04:58:09.741Z",
   "store": "Kvore",
   "domain": "kvore.com.au",
   "currency": "AUD",
@@ -12,7 +12,7 @@
     "notSubscribed": 2,
     "unsubscribed": 0,
     "totalProducts": 7,
-    "totalInventory": 296
+    "totalInventory": 293
   },
   "salesTrend": {
     "today": {
@@ -41,10 +41,6 @@
     }
   },
   "dailyRevenue": [
-    {
-      "date": "2026-11-12",
-      "revenue": 0
-    },
     {
       "date": "2026-11-13",
       "revenue": 0
@@ -160,6 +156,10 @@
     {
       "date": "2026-12-11",
       "revenue": 0
+    },
+    {
+      "date": "2026-12-12",
+      "revenue": 0
     }
   ],
   "products": [
@@ -186,7 +186,7 @@
       "type": "Socks",
       "sku": "KV-SK-BLK",
       "price": 15,
-      "inventory": 45,
+      "inventory": 44,
       "unitsSold": 1,
       "revenue": 15
     },
@@ -195,7 +195,7 @@
       "type": "Socks",
       "sku": "KV-SK-WHT",
       "price": 15,
-      "inventory": 45,
+      "inventory": 43,
       "unitsSold": 1,
       "revenue": 15
     },
@@ -233,7 +233,7 @@
       "revenue": 125
     },
     "Socks": {
-      "units": 90,
+      "units": 87,
       "revenue": 30
     },
     "Other": {
