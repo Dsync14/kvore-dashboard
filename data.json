@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T04:58:09.741Z",
+  "lastUpdated": "2026-12-13T03:44:52.649Z",
   "store": "Kvore",
   "domain": "kvore.com.au",
   "currency": "AUD",
@@ -41,10 +41,6 @@
     }
   },
   "dailyRevenue": [
-    {
-      "date": "2026-11-13",
-      "revenue": 0
-    },
     {
       "date": "2026-11-14",
       "revenue": 0
@@ -159,6 +155,10 @@
     },
     {
       "date": "2026-12-12",
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-13",
       "revenue": 0
     }
   ],
