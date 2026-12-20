@@ -1,38 +1,38 @@
 {
-  "lastUpdated": "2026-12-19T16:25:17.457Z",
+  "lastUpdated": "2026-12-20T03:17:47.110Z",
   "store": "Kvore",
   "domain": "kvore.com.au",
   "currency": "AUD",
   "metrics": {
-    "totalRevenue": 149.5,
-    "totalOrders": 2,
-    "aov": 74.75,
-    "totalCustomers": 17,
-    "activeSubscribers": 15,
+    "totalRevenue": 212,
+    "totalOrders": 3,
+    "aov": 70.67,
+    "totalCustomers": 18,
+    "activeSubscribers": 16,
     "notSubscribed": 2,
     "unsubscribed": 0,
     "totalProducts": 7,
-    "totalInventory": 293
+    "totalInventory": 291
   },
   "salesTrend": {
     "today": {
-      "revenue": 0,
-      "orders": 0,
-      "trend": "flat"
+      "revenue": 62.5,
+      "orders": 1,
+      "trend": "up"
     },
     "thisWeek": {
-      "revenue": 0,
-      "orders": 0,
-      "trend": "flat"
+      "revenue": 62.5,
+      "orders": 1,
+      "trend": "up"
     },
     "thisMonth": {
-      "revenue": 149.5,
-      "orders": 2,
+      "revenue": 212,
+      "orders": 3,
       "trend": "up"
     },
     "last30Days": {
-      "revenue": 149.5,
-      "orders": 2,
+      "revenue": 212,
+      "orders": 3,
       "trend": "up"
     },
     "prevMonth": {
@@ -41,10 +41,6 @@
     }
   },
   "dailyRevenue": [
-    {
-      "date": "2026-11-20",
-      "revenue": 0
-    },
     {
       "date": "2026-11-21",
       "revenue": 0
@@ -160,6 +156,10 @@
     {
       "date": "2026-12-19",
       "revenue": 0
+    },
+    {
+      "date": "2026-12-20",
+      "revenue": 62.5
     }
   ],
   "products": [
@@ -168,18 +168,18 @@
       "type": "T Shirt",
       "sku": "KV-TS-BLF-S",
       "price": 65,
-      "inventory": 51,
-      "unitsSold": 1,
-      "revenue": 65
+      "inventory": 50,
+      "unitsSold": 2,
+      "revenue": 130
     },
     {
       "name": "Off Radar Moto Tee",
       "type": "T Shirt",
       "sku": "KV-TS-ORW-S",
       "price": 60,
-      "inventory": 49,
-      "unitsSold": 1,
-      "revenue": 60
+      "inventory": 48,
+      "unitsSold": 2,
+      "revenue": 120
     },
     {
       "name": "Black Essential Socks",
@@ -229,8 +229,8 @@
   ],
   "categoryDistribution": {
     "T Shirt": {
-      "units": 206,
-      "revenue": 125
+      "units": 204,
+      "revenue": 250
     },
     "Socks": {
       "units": 87,
@@ -242,6 +242,13 @@
     }
   },
   "recentOrders": [
+    {
+      "id": 1006,
+      "date": "2026-12-20T12:06:12+11:00",
+      "customer": "Amandeep Saini",
+      "total": 62.5,
+      "status": "paid"
+    },
     {
       "id": 1005,
       "date": "2026-12-10T21:29:58+11:00",
