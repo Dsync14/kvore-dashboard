@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-25T04:16:41.413Z",
+  "lastUpdated": "2026-12-25T18:13:40.366Z",
   "store": "Kvore",
   "domain": "kvore.com.au",
   "currency": "AUD",
   "metrics": {
-    "totalRevenue": 212,
-    "totalOrders": 3,
-    "aov": 70.67,
-    "totalCustomers": 18,
-    "activeSubscribers": 16,
+    "totalRevenue": 276,
+    "totalOrders": 4,
+    "aov": 69,
+    "totalCustomers": 19,
+    "activeSubscribers": 17,
     "notSubscribed": 2,
     "unsubscribed": 0,
     "totalProducts": 7,
-    "totalInventory": 291
+    "totalInventory": 290
   },
   "salesTrend": {
     "today": {
@@ -21,18 +21,18 @@
       "trend": "flat"
     },
     "thisWeek": {
-      "revenue": 0,
-      "orders": 0,
-      "trend": "flat"
+      "revenue": 64,
+      "orders": 1,
+      "trend": "up"
     },
     "thisMonth": {
-      "revenue": 212,
-      "orders": 3,
+      "revenue": 276,
+      "orders": 4,
       "trend": "up"
     },
     "last30Days": {
-      "revenue": 212,
-      "orders": 3,
+      "revenue": 276,
+      "orders": 4,
       "trend": "up"
     },
     "prevMonth": {
@@ -159,7 +159,7 @@
     },
     {
       "date": "2026-12-25",
-      "revenue": 0
+      "revenue": 64
     }
   ],
   "products": [
@@ -180,6 +180,15 @@
       "inventory": 48,
       "unitsSold": 2,
       "revenue": 120
+    },
+    {
+      "name": "Szn 01 Highway Tee",
+      "type": "T Shirt",
+      "sku": "KV-TS-ORB-S",
+      "price": 60,
+      "inventory": 53,
+      "unitsSold": 1,
+      "revenue": 60
     },
     {
       "name": "Black Essential Socks",
@@ -209,15 +218,6 @@
       "revenue": 0
     },
     {
-      "name": "Szn 01 Highway Tee",
-      "type": "T Shirt",
-      "sku": "KV-TS-ORB-S",
-      "price": 60,
-      "inventory": 54,
-      "unitsSold": 0,
-      "revenue": 0
-    },
-    {
       "name": "Unsettle Box Tee",
       "type": "T Shirt",
       "sku": "KV-TS-MU-S",
@@ -229,8 +229,8 @@
   ],
   "categoryDistribution": {
     "T Shirt": {
-      "units": 204,
-      "revenue": 250
+      "units": 203,
+      "revenue": 310
     },
     "Socks": {
       "units": 87,
@@ -242,6 +242,13 @@
     }
   },
   "recentOrders": [
+    {
+      "id": 1007,
+      "date": "2026-12-25T21:17:53+11:00",
+      "customer": "Michelle Trieu",
+      "total": 64,
+      "status": "paid"
+    },
     {
       "id": 1006,
       "date": "2026-12-20T12:06:12+11:00",
