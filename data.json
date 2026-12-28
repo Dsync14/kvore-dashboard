@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T04:21:34.142Z",
+  "lastUpdated": "2026-12-28T21:54:15.887Z",
   "store": "Kvore",
   "domain": "kvore.com.au",
   "currency": "AUD",
@@ -7,8 +7,8 @@
     "totalRevenue": 276,
     "totalOrders": 4,
     "aov": 69,
-    "totalCustomers": 21,
-    "activeSubscribers": 19,
+    "totalCustomers": 22,
+    "activeSubscribers": 20,
     "notSubscribed": 2,
     "unsubscribed": 0,
     "totalProducts": 7,
